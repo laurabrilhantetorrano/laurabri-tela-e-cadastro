@@ -32,6 +32,40 @@ export default function Listagem() {
                 <td>📝</td>
                 <td>🗑️</td>
             </tr>
+
+             <tr>
+                <td>Ellen Lopes</td>
+                <td>ellenlopes@gmail.com</td>
+                <td>bri0804</td>
+                <td>📝</td>
+                <td>🗑️</td>
+            </tr>
+
+             <tr>
+                <td>Thalita de Oliveira</td>
+                <td>thalitadeoliveira@gmail.com</td>
+                <td>040509</td>
+                <td>📝</td>
+                <td>🗑️</td>
+            </tr>
+
+            <tr>
+                <td>Alessa Rovigatti</td>
+                <td>alessarovigatti@gmail.com</td>
+                <td>08032009</td>
+                <td>📝</td>
+                <td>🗑️</td>
+            </tr>
+
+            <tr>
+                <td>Vinicius Matos</td>
+                <td>viniciusmatos@gmail.com</td>
+                <td>vini08</td>
+                <td>📝</td>
+                <td>🗑️</td>
+            </tr>
+
+
         </table>
 
         </main>
